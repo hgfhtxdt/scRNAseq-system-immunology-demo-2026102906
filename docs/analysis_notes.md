@@ -20,3 +20,4 @@ scRNAseq-system-immunology-demo-2026102906
 - only.pos = TRUE
 - min.pct = 0.25
 - logfc.threshold = 0.25
+- Git workflow checked
